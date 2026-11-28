@@ -11,7 +11,7 @@
 Functions for  performing Least-Squares beamforming
 """
 import numpy as np
-from numpy.linalg.linalg import multi_dot
+from numpy.linalg import multi_dot
 from obspy.signal.array_analysis import get_spoint, get_geometry
 import matplotlib.dates as mdates
 
