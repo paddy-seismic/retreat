@@ -169,8 +169,8 @@ def update_plot(st, data, array_params, to_plot, spectro, inv, array_resp, logfi
         ax[aindex, 0].set_xlim(pstart, pend)
 
         if (to_plot["relpow_ymin"] != 'auto') or (to_plot["relpow_ymax"] != 'auto'):
-            slow_ymin = float(to_plot["relpow_ymin"])
-            slow_ymax = float(to_plot["relpow_ymax"])
+            relpow_ymin = float(to_plot["relpow_ymin"])
+            relpow_ymax = float(to_plot["relpow_ymax"])
             ax[aindex, 0].set_ylim(relpow_ymin, relpow_ymax)
 
         ax[aindex, 0].xaxis.set_major_locator(xlocator)
