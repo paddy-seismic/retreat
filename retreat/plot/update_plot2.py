@@ -344,8 +344,8 @@ def update_plot(st, data, array_params, to_plot, spectro, inv, array_resp, narra
                 ax[aindex, 0].set_xlim(pstart[n], pend[n])
 
                 if (to_plot["relpow_ymin"][n] != 'auto') or (to_plot["relpow_ymax"][n] != 'auto'):
-                    slow_ymin = float(to_plot["relpow_ymin"][n])
-                    slow_ymax = float(to_plot["relpow_ymax"][n])
+                    relpow_ymin = float(to_plot["relpow_ymin"][n])
+                    relpow_ymax = float(to_plot["relpow_ymax"][n])
                     ax[aindex, 0].set_ylim(relpow_ymin, relpow_ymax)
 
                 ax[aindex, 0].xaxis.set_major_locator(xlocator)
@@ -374,8 +374,8 @@ def update_plot(st, data, array_params, to_plot, spectro, inv, array_resp, narra
 
             for n in range(narrays):
                 if (to_plot["relpow_ymin"][n] != 'auto') or (to_plot["relpow_ymax"][n] != 'auto'):
-                    slow_ymin = float(to_plot["relpow_ymin"][n])
-                    slow_ymax = float(to_plot["relpow_ymax"][n])
+                    relpow_ymin = float(to_plot["relpow_ymin"][n])
+                    relpow_ymax = float(to_plot["relpow_ymax"][n])
                     ax[aindex, 0].set_ylim(relpow_ymin, relpow_ymax)
                     print('Warning: arraysep is False, but relpow axis limits defined.')
                     print('Using limits for Array', n+1, 'for combined plot')
